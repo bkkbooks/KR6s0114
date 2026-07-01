@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6s0114/v1
+canonical_location: https://kanripo.org/bkk/KR6s0114/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 惠運禪師將來教法目錄
+  identifiers:
+    alt_id:
+    - T55n2168A
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2168A.xml
+    old_id: T55n2168A
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 原
+  label: 原
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0114_000.yaml, hash: 'sha256:d6e928b8e7b24236af0e44f7073131a1dd95008c7cbce959c0213389dbd3e6ff'}
+  - {seq: 1, filename: KR6s0114_001.yaml, hash: 'sha256:a89c74e60c25de839d572c172ee38ba425a89a7610e3837737d3e1267211a808'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6s0114_001.markers.yaml, hash: 'sha256:b16d07588c32474b5b251a3f44cc102fdad11d566fb41a52cc33b86d53d243b0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0114_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1014
+  label: 惠運禪師將來教法目錄
+  type: juan
+  level: 1
+hash: sha256:3f3dfe78f889128326d064dd8dc16584d5fdb362042992c05cd58daf120aa64a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

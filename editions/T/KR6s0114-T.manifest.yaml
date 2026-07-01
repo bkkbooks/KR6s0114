@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6s0114/T/v1
+canonical_location: https://kanripo.org/bkk/KR6s0114/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 惠運禪師將來教法目錄
+  identifiers:
+    krp: KR6s0114
+    cbeta: T55n2168A
+    cbeta_old_id: T55n2168A
+    authorityid: CA0001493A
+    json_key: T2168A
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2168A.xml
+    old_id: T55n2168A
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0114_000-T.yaml, hash: 'sha256:d6e928b8e7b24236af0e44f7073131a1dd95008c7cbce959c0213389dbd3e6ff'}
+  - {seq: 1, filename: KR6s0114_001-T.yaml, hash: 'sha256:ace0cecdee1aa87fef4e14031db2c569da904be730bdecd7dd2ee4a82711384c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0114_000-T.markers.yaml, hash: 'sha256:0b1fe11a2a5532ef6f001f961f048a9e4cd1620f761390bd7195a551f68ee577'}
+  - {seq: 1, role: markers, filename: assets/KR6s0114_001-T.markers.yaml, hash: 'sha256:4433444133da13e88023e007623eaa56fad3e339ee3b6326f3dc7c98565d7431'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0114_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1014
+  label: 惠運禪師將來教法目錄
+  type: juan
+  level: 1
+hash: sha256:640a308f099490f1753abe3bf34b54d73644177632f63baddb6ac58374996852

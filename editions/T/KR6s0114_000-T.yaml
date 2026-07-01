@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0114/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 惠運禪師將來教法目錄
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2168A.xml
+    old_id: T55n2168A
+hash: sha256:d6e928b8e7b24236af0e44f7073131a1dd95008c7cbce959c0213389dbd3e6ff
