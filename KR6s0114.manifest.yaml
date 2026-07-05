@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6s0114_000.yaml, hash: 'sha256:d6e928b8e7b24236af0e44f7073131a1dd95008c7cbce959c0213389dbd3e6ff'}
-  - {seq: 1, filename: KR6s0114_001.yaml, hash: 'sha256:a89c74e60c25de839d572c172ee38ba425a89a7610e3837737d3e1267211a808'}
+  - {seq: 1, filename: KR6s0114_001.yaml, hash: 'sha256:ace0cecdee1aa87fef4e14031db2c569da904be730bdecd7dd2ee4a82711384c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0114_001.markers.yaml, hash: 'sha256:b16d07588c32474b5b251a3f44cc102fdad11d566fb41a52cc33b86d53d243b0'}
+  - {seq: 0, role: markers, filename: assets/KR6s0114_000.markers.yaml, hash: 'sha256:da41b0dd7de2a41efc33245e774e91f9d92df5ca82a508c35493c883ec3305ea'}
+  - {seq: 1, role: markers, filename: assets/KR6s0114_001.markers.yaml, hash: 'sha256:5204a65ffd871805472a7f04b38a04a5bae12fad63ba261b9bbc7856c0e9946c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 惠運禪師將來教法目錄
   type: juan
   level: 1
-hash: sha256:3f3dfe78f889128326d064dd8dc16584d5fdb362042992c05cd58daf120aa64a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:745b8207e0c4ce32ab47660e08f3c2a3458fde216aa7068ee1fe5e502e459987
