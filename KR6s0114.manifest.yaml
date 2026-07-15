@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6s0114/v1
 canonical_location: https://kanripo.org/bkk/KR6s0114/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 惠運禪師將來教法目錄
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6s0114_000.yaml, hash: 'sha256:d6e928b8e7b24236af0e44f7073131a1dd95008c7cbce959c0213389dbd3e6ff'}
-  - {seq: 1, filename: KR6s0114_001.yaml, hash: 'sha256:ace0cecdee1aa87fef4e14031db2c569da904be730bdecd7dd2ee4a82711384c'}
+  - {seq: 1, filename: KR6s0114_001.yaml, hash: 'sha256:b95742d90229bdbaa0596ee60f31ea299da277ebaace03af9efdbc0a5ed6f21a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6s0114_000.markers.yaml, hash: 'sha256:da41b0dd7de2a41efc33245e774e91f9d92df5ca82a508c35493c883ec3305ea'}
-  - {seq: 1, role: markers, filename: assets/KR6s0114_001.markers.yaml, hash: 'sha256:5204a65ffd871805472a7f04b38a04a5bae12fad63ba261b9bbc7856c0e9946c'}
+  - {seq: 1, role: markers, filename: assets/KR6s0114_001.markers.yaml, hash: 'sha256:1f89f4b4497e578dafea6b0c917d92b2290d6179c15399133a2591410e54e6ee'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 惠運禪師將來教法目錄
   type: juan
   level: 1
-hash: sha256:745b8207e0c4ce32ab47660e08f3c2a3458fde216aa7068ee1fe5e502e459987
+hash: sha256:0d51b895da2c99f91f9be3249016492ed9afb6dabb90e15531a4de2ea64076ae
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
